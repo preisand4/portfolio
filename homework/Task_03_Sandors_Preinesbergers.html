@@ -1,0 +1,174 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>HTML Elements Reference</title></head><body><h1>HTML Elements Reference</h1><p>Sandors Preinesbergers — Web Technologies — 07.10.2026</p><p>Study reference with short explanations and code examples. Old and experimental elements are included for reference, not recommended for ordinary use. Examples are displayed as code; media filenames are illustrative.</p><p>Reference: <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">MDN HTML elements reference</a></p>
+<h2>Main root</h2><dl>
+<dt><strong>&lt;html&gt;</strong></dt><dd>Wraps the whole page.<pre><code>&lt;html lang=&quot;en&quot;&gt;...&lt;/html&gt;</code></pre></dd>
+</dl>
+<h2>Document metadata</h2><dl>
+<dt><strong>&lt;base&gt;</strong></dt><dd>Sets the starting URL for relative links.<pre><code>&lt;base href=&quot;https://example.com/&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;head&gt;</strong></dt><dd>Keeps page settings together.<pre><code>&lt;head&gt;&lt;title&gt;Study&lt;/title&gt;&lt;/head&gt;</code></pre></dd>
+<dt><strong>&lt;link&gt;</strong></dt><dd>Connects a separate resource.<pre><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;meta&gt;</strong></dt><dd>Supplies page settings such as encoding.<pre><code>&lt;meta charset=&quot;UTF-8&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;style&gt;</strong></dt><dd>Holds CSS rules.<pre><code>&lt;style&gt;p { color: blue; }&lt;/style&gt;</code></pre></dd>
+<dt><strong>&lt;title&gt;</strong></dt><dd>Names the browser tab.<pre><code>&lt;title&gt;Study notes&lt;/title&gt;</code></pre></dd>
+</dl>
+<h2>Sectioning root</h2><dl>
+<dt><strong>&lt;body&gt;</strong></dt><dd>Holds the page content.<pre><code>&lt;body&gt;&lt;p&gt;Hello&lt;/p&gt;&lt;/body&gt;</code></pre></dd>
+</dl>
+<h2>Content sectioning</h2><dl>
+<dt><strong>&lt;address&gt;</strong></dt><dd>Shows contact details.<pre><code>&lt;address&gt;Contact: example@example.com&lt;/address&gt;</code></pre></dd>
+<dt><strong>&lt;article&gt;</strong></dt><dd>Groups a standalone item.<pre><code>&lt;article&gt;&lt;h2&gt;News&lt;/h2&gt;&lt;p&gt;New course.&lt;/p&gt;&lt;/article&gt;</code></pre></dd>
+<dt><strong>&lt;aside&gt;</strong></dt><dd>Holds related extra information.<pre><code>&lt;aside&gt;Extra reading&lt;/aside&gt;</code></pre></dd>
+<dt><strong>&lt;footer&gt;</strong></dt><dd>Groups closing information.<pre><code>&lt;footer&gt;Course notes&lt;/footer&gt;</code></pre></dd>
+<dt><strong>&lt;header&gt;</strong></dt><dd>Introduces a page or section.<pre><code>&lt;header&gt;My website&lt;/header&gt;</code></pre></dd>
+<dt><strong>&lt;h1&gt;</strong></dt><dd>Marks the top heading.<pre><code>&lt;h1&gt;My website&lt;/h1&gt;</code></pre></dd>
+<dt><strong>&lt;h2&gt;</strong></dt><dd>Marks a major subsection.<pre><code>&lt;h2&gt;Education&lt;/h2&gt;</code></pre></dd>
+<dt><strong>&lt;h3&gt;</strong></dt><dd>Marks a heading below h2.<pre><code>&lt;h3&gt;University&lt;/h3&gt;</code></pre></dd>
+<dt><strong>&lt;h4&gt;</strong></dt><dd>Marks a heading below h3.<pre><code>&lt;h4&gt;Year one&lt;/h4&gt;</code></pre></dd>
+<dt><strong>&lt;h5&gt;</strong></dt><dd>Marks a heading below h4.<pre><code>&lt;h5&gt;Semester one&lt;/h5&gt;</code></pre></dd>
+<dt><strong>&lt;h6&gt;</strong></dt><dd>Marks the deepest heading level.<pre><code>&lt;h6&gt;Module notes&lt;/h6&gt;</code></pre></dd>
+<dt><strong>&lt;hgroup&gt;</strong></dt><dd>Connects a heading with its subtitle.<pre><code>&lt;hgroup&gt;&lt;h2&gt;HTML&lt;/h2&gt;&lt;p&gt;Basics&lt;/p&gt;&lt;/hgroup&gt;</code></pre></dd>
+<dt><strong>&lt;main&gt;</strong></dt><dd>Identifies the central page content.<pre><code>&lt;main&gt;Course notes&lt;/main&gt;</code></pre></dd>
+<dt><strong>&lt;nav&gt;</strong></dt><dd>Groups navigation links.<pre><code>&lt;nav&gt;&lt;a href=&quot;#top&quot;&gt;Home&lt;/a&gt;&lt;/nav&gt;</code></pre></dd>
+<dt><strong>&lt;section&gt;</strong></dt><dd>Groups content by topic.<pre><code>&lt;section&gt;&lt;h2&gt;Studies&lt;/h2&gt;&lt;/section&gt;</code></pre></dd>
+<dt><strong>&lt;search&gt;</strong></dt><dd>Groups search or filter controls.<pre><code>&lt;search&gt;&lt;input type=&quot;search&quot; aria-label=&quot;Search&quot;&gt;&lt;/search&gt;</code></pre></dd>
+</dl>
+<h2>Text content</h2><dl>
+<dt><strong>&lt;blockquote&gt;</strong></dt><dd>Sets apart a long quotation.<pre><code>&lt;blockquote&gt;Practice makes progress.&lt;/blockquote&gt;</code></pre></dd>
+<dt><strong>&lt;dd&gt;</strong></dt><dd>Explains a listed term.<pre><code>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup&lt;/dd&gt;&lt;/dl&gt;</code></pre></dd>
+<dt><strong>&lt;div&gt;</strong></dt><dd>Groups content without special meaning.<pre><code>&lt;div&gt;Notes&lt;/div&gt;</code></pre></dd>
+<dt><strong>&lt;dl&gt;</strong></dt><dd>Pairs terms with explanations.<pre><code>&lt;dl&gt;&lt;dt&gt;CSS&lt;/dt&gt;&lt;dd&gt;Styling&lt;/dd&gt;&lt;/dl&gt;</code></pre></dd>
+<dt><strong>&lt;dt&gt;</strong></dt><dd>Names a term in a description list.<pre><code>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;Markup&lt;/dd&gt;&lt;/dl&gt;</code></pre></dd>
+<dt><strong>&lt;figcaption&gt;</strong></dt><dd>Labels a figure.<pre><code>&lt;figure&gt;&lt;p&gt;Example&lt;/p&gt;&lt;figcaption&gt;Figure 1&lt;/figcaption&gt;&lt;/figure&gt;</code></pre></dd>
+<dt><strong>&lt;figure&gt;</strong></dt><dd>Groups an illustration or example.<pre><code>&lt;figure&gt;&lt;p&gt;Example&lt;/p&gt;&lt;/figure&gt;</code></pre></dd>
+<dt><strong>&lt;hr&gt;</strong></dt><dd>Separates different topics.<pre><code>&lt;hr&gt;</code></pre></dd>
+<dt><strong>&lt;li&gt;</strong></dt><dd>Adds one list entry.<pre><code>&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;/ul&gt;</code></pre></dd>
+<dt><strong>&lt;menu&gt;</strong></dt><dd>Groups a list of commands.<pre><code>&lt;menu&gt;&lt;li&gt;&lt;button type=&quot;button&quot;&gt;Save&lt;/button&gt;&lt;/li&gt;&lt;/menu&gt;</code></pre></dd>
+<dt><strong>&lt;ol&gt;</strong></dt><dd>Numbers list entries.<pre><code>&lt;ol&gt;&lt;li&gt;Read&lt;/li&gt;&lt;li&gt;Practice&lt;/li&gt;&lt;/ol&gt;</code></pre></dd>
+<dt><strong>&lt;p&gt;</strong></dt><dd>Groups a paragraph.<pre><code>&lt;p&gt;I study HTML.&lt;/p&gt;</code></pre></dd>
+<dt><strong>&lt;pre&gt;</strong></dt><dd>Preserves spaces and newlines.<pre><code>&lt;pre&gt;Line 1
+  Line 2&lt;/pre&gt;</code></pre></dd>
+<dt><strong>&lt;ul&gt;</strong></dt><dd>Makes a bulleted list.<pre><code>&lt;ul&gt;&lt;li&gt;HTML&lt;/li&gt;&lt;li&gt;CSS&lt;/li&gt;&lt;/ul&gt;</code></pre></dd>
+</dl>
+<h2>Inline text semantics</h2><dl>
+<dt><strong>&lt;a&gt;</strong></dt><dd>Makes a clickable link.<pre><code>&lt;a href=&quot;https://example.com&quot;&gt;Example&lt;/a&gt;</code></pre></dd>
+<dt><strong>&lt;abbr&gt;</strong></dt><dd>Marks a shortened term.<pre><code>&lt;abbr title=&quot;HyperText Markup Language&quot;&gt;HTML&lt;/abbr&gt;</code></pre></dd>
+<dt><strong>&lt;b&gt;</strong></dt><dd>Draws attention without adding importance.<pre><code>&lt;b&gt;Keyword&lt;/b&gt;</code></pre></dd>
+<dt><strong>&lt;bdi&gt;</strong></dt><dd>Isolates a text direction.<pre><code>&lt;bdi&gt;اسم&lt;/bdi&gt;</code></pre></dd>
+<dt><strong>&lt;bdo&gt;</strong></dt><dd>Forces a reading direction.<pre><code>&lt;bdo dir=&quot;rtl&quot;&gt;ABC&lt;/bdo&gt;</code></pre></dd>
+<dt><strong>&lt;br&gt;</strong></dt><dd>Starts a new line.<pre><code>First&lt;br&gt;Second</code></pre></dd>
+<dt><strong>&lt;cite&gt;</strong></dt><dd>Names a creative work.<pre><code>&lt;cite&gt;Hamlet&lt;/cite&gt;</code></pre></dd>
+<dt><strong>&lt;code&gt;</strong></dt><dd>Marks a code fragment.<pre><code>&lt;code&gt;let x = 1;&lt;/code&gt;</code></pre></dd>
+<dt><strong>&lt;data&gt;</strong></dt><dd>Connects a label with a machine value.<pre><code>&lt;data value=&quot;101&quot;&gt;Course A&lt;/data&gt;</code></pre></dd>
+<dt><strong>&lt;dfn&gt;</strong></dt><dd>Identifies a term being defined.<pre><code>&lt;dfn&gt;HTML&lt;/dfn&gt; is a markup language.</code></pre></dd>
+<dt><strong>&lt;em&gt;</strong></dt><dd>Adds spoken emphasis.<pre><code>&lt;em&gt;Really&lt;/em&gt;</code></pre></dd>
+<dt><strong>&lt;i&gt;</strong></dt><dd>Marks text in a different voice.<pre><code>&lt;i&gt;et cetera&lt;/i&gt;</code></pre></dd>
+<dt><strong>&lt;kbd&gt;</strong></dt><dd>Shows user input.<pre><code>&lt;kbd&gt;Enter&lt;/kbd&gt;</code></pre></dd>
+<dt><strong>&lt;mark&gt;</strong></dt><dd>Highlights relevant text.<pre><code>&lt;mark&gt;Revision&lt;/mark&gt;</code></pre></dd>
+<dt><strong>&lt;q&gt;</strong></dt><dd>Marks a short quotation.<pre><code>&lt;q&gt;Hello&lt;/q&gt;</code></pre></dd>
+<dt><strong>&lt;rp&gt;</strong></dt><dd>Supplies fallback ruby brackets.<pre><code>&lt;ruby&gt;字&lt;rp&gt;(&lt;/rp&gt;&lt;rt&gt;ji&lt;/rt&gt;&lt;rp&gt;)&lt;/rp&gt;&lt;/ruby&gt;</code></pre></dd>
+<dt><strong>&lt;rt&gt;</strong></dt><dd>Adds the ruby reading.<pre><code>&lt;ruby&gt;字&lt;rt&gt;ji&lt;/rt&gt;&lt;/ruby&gt;</code></pre></dd>
+<dt><strong>&lt;ruby&gt;</strong></dt><dd>Adds pronunciation beside text.<pre><code>&lt;ruby&gt;字&lt;rt&gt;ji&lt;/rt&gt;&lt;/ruby&gt;</code></pre></dd>
+<dt><strong>&lt;s&gt;</strong></dt><dd>Marks information no longer accurate.<pre><code>&lt;s&gt;Old price&lt;/s&gt;</code></pre></dd>
+<dt><strong>&lt;samp&gt;</strong></dt><dd>Shows example program output.<pre><code>&lt;samp&gt;Success&lt;/samp&gt;</code></pre></dd>
+<dt><strong>&lt;small&gt;</strong></dt><dd>Marks side notes or fine print.<pre><code>&lt;small&gt;Terms apply.&lt;/small&gt;</code></pre></dd>
+<dt><strong>&lt;span&gt;</strong></dt><dd>Groups a short inline fragment.<pre><code>&lt;span lang=&quot;es&quot;&gt;Hola&lt;/span&gt;</code></pre></dd>
+<dt><strong>&lt;strong&gt;</strong></dt><dd>Shows strong importance.<pre><code>&lt;strong&gt;Important&lt;/strong&gt;</code></pre></dd>
+<dt><strong>&lt;sub&gt;</strong></dt><dd>Lowers text below the baseline.<pre><code>H&lt;sub&gt;2&lt;/sub&gt;O</code></pre></dd>
+<dt><strong>&lt;sup&gt;</strong></dt><dd>Raises text above the baseline.<pre><code>x&lt;sup&gt;2&lt;/sup&gt;</code></pre></dd>
+<dt><strong>&lt;time&gt;</strong></dt><dd>Identifies a date or time.<pre><code>&lt;time datetime=&quot;2026-10-07&quot;&gt;7 October&lt;/time&gt;</code></pre></dd>
+<dt><strong>&lt;u&gt;</strong></dt><dd>Marks an annotation such as a spelling issue.<pre><code>&lt;u&gt;mispeling&lt;/u&gt;</code></pre></dd>
+<dt><strong>&lt;var&gt;</strong></dt><dd>Names a variable.<pre><code>&lt;var&gt;x&lt;/var&gt;</code></pre></dd>
+<dt><strong>&lt;wbr&gt;</strong></dt><dd>Allows an optional word break.<pre><code>long&lt;wbr&gt;word</code></pre></dd>
+</dl>
+<h2>Image and multimedia</h2><dl>
+<dt><strong>&lt;area&gt;</strong></dt><dd>Defines a clickable image region.<pre><code>&lt;map name=&quot;m&quot;&gt;&lt;area shape=&quot;rect&quot; coords=&quot;0,0,50,50&quot; href=&quot;#top&quot; alt=&quot;Top&quot;&gt;&lt;/map&gt;</code></pre></dd>
+<dt><strong>&lt;audio&gt;</strong></dt><dd>Adds a sound player.<pre><code>&lt;audio controls src=&quot;sound.mp3&quot;&gt;&lt;/audio&gt;</code></pre></dd>
+<dt><strong>&lt;img&gt;</strong></dt><dd>Displays an image.<pre><code>&lt;img src=&quot;photo.png&quot; alt=&quot;Example photo&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;map&gt;</strong></dt><dd>Groups clickable image regions.<pre><code>&lt;map name=&quot;m&quot;&gt;&lt;area shape=&quot;rect&quot; coords=&quot;0,0,50,50&quot; href=&quot;#top&quot; alt=&quot;Top&quot;&gt;&lt;/map&gt;</code></pre></dd>
+<dt><strong>&lt;track&gt;</strong></dt><dd>Adds timed captions to media.<pre><code>&lt;video controls&gt;&lt;track kind=&quot;captions&quot; src=&quot;captions.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></dd>
+<dt><strong>&lt;video&gt;</strong></dt><dd>Adds a video player.<pre><code>&lt;video controls src=&quot;clip.mp4&quot;&gt;&lt;/video&gt;</code></pre></dd>
+</dl>
+<h2>Embedded content</h2><dl>
+<dt><strong>&lt;embed&gt;</strong></dt><dd>Inserts an external resource.<pre><code>&lt;embed src=&quot;notes.pdf&quot; type=&quot;application/pdf&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;fencedframe&gt;</strong></dt><dd>Embeds content with privacy restrictions.<pre><code>&lt;fencedframe&gt;&lt;/fencedframe&gt;</code></pre></dd>
+<dt><strong>&lt;iframe&gt;</strong></dt><dd>Displays another page inside this one.<pre><code>&lt;iframe title=&quot;Example&quot; srcdoc=&quot;Hello&quot;&gt;&lt;/iframe&gt;</code></pre></dd>
+<dt><strong>&lt;object&gt;</strong></dt><dd>Loads an external resource with fallback.<pre><code>&lt;object data=&quot;notes.pdf&quot;&gt;Notes unavailable&lt;/object&gt;</code></pre></dd>
+<dt><strong>&lt;picture&gt;</strong></dt><dd>Offers alternative image versions.<pre><code>&lt;picture&gt;&lt;source media=&quot;(min-width: 600px)&quot; srcset=&quot;large.png&quot;&gt;&lt;img src=&quot;small.png&quot; alt=&quot;Example&quot;&gt;&lt;/picture&gt;</code></pre></dd>
+<dt><strong>&lt;source&gt;</strong></dt><dd>Offers an alternative media file.<pre><code>&lt;audio controls&gt;&lt;source src=&quot;sound.mp3&quot; type=&quot;audio/mpeg&quot;&gt;&lt;/audio&gt;</code></pre></dd>
+</dl>
+<h2>SVG and MathML</h2><dl>
+<dt><strong>&lt;svg&gt;</strong></dt><dd>Contains scalable vector graphics.<pre><code>&lt;svg width=&quot;60&quot; height=&quot;60&quot;&gt;&lt;circle cx=&quot;30&quot; cy=&quot;30&quot; r=&quot;20&quot; fill=&quot;blue&quot;/&gt;&lt;/svg&gt;</code></pre></dd>
+<dt><strong>&lt;math&gt;</strong></dt><dd>Contains mathematical notation.<pre><code>&lt;math&gt;&lt;msup&gt;&lt;mi&gt;x&lt;/mi&gt;&lt;mn&gt;2&lt;/mn&gt;&lt;/msup&gt;&lt;/math&gt;</code></pre></dd>
+</dl>
+<h2>Scripting</h2><dl>
+<dt><strong>&lt;canvas&gt;</strong></dt><dd>Provides a surface for scripted drawing.<pre><code>&lt;canvas width=&quot;100&quot; height=&quot;50&quot;&gt;Drawing&lt;/canvas&gt;</code></pre></dd>
+<dt><strong>&lt;noscript&gt;</strong></dt><dd>Shows fallback when scripts are unavailable.<pre><code>&lt;noscript&gt;JavaScript is disabled.&lt;/noscript&gt;</code></pre></dd>
+<dt><strong>&lt;script&gt;</strong></dt><dd>Contains or loads program code.<pre><code>&lt;script&gt;console.log(&#x27;Hello&#x27;);&lt;/script&gt;</code></pre></dd>
+</dl>
+<h2>Demarcating edits</h2><dl>
+<dt><strong>&lt;del&gt;</strong></dt><dd>Marks removed content.<pre><code>&lt;del&gt;Monday&lt;/del&gt;</code></pre></dd>
+<dt><strong>&lt;ins&gt;</strong></dt><dd>Marks added content.<pre><code>&lt;ins&gt;Tuesday&lt;/ins&gt;</code></pre></dd>
+</dl>
+<h2>Table content</h2><dl>
+<dt><strong>&lt;caption&gt;</strong></dt><dd>Names a table.<pre><code>&lt;table&gt;&lt;caption&gt;Marks&lt;/caption&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;col&gt;</strong></dt><dd>Identifies columns for shared settings.<pre><code>&lt;table&gt;&lt;colgroup&gt;&lt;col&gt;&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;colgroup&gt;</strong></dt><dd>Groups table columns.<pre><code>&lt;table&gt;&lt;colgroup&gt;&lt;col&gt;&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;table&gt;</strong></dt><dd>Arranges information in rows and columns.<pre><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;HTML&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;tbody&gt;</strong></dt><dd>Groups main data rows.<pre><code>&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;td&gt;</strong></dt><dd>Holds one data cell.<pre><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;tfoot&gt;</strong></dt><dd>Groups concluding table rows.<pre><code>&lt;table&gt;&lt;tfoot&gt;&lt;tr&gt;&lt;td&gt;Total: 9&lt;/td&gt;&lt;/tr&gt;&lt;/tfoot&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;th&gt;</strong></dt><dd>Labels a row or column.<pre><code>&lt;table&gt;&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Mark&lt;/th&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;thead&gt;</strong></dt><dd>Groups table heading rows.<pre><code>&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Mark&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;/table&gt;</code></pre></dd>
+<dt><strong>&lt;tr&gt;</strong></dt><dd>Makes a table row.<pre><code>&lt;table&gt;&lt;tr&gt;&lt;td&gt;9&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre></dd>
+</dl>
+<h2>Forms</h2><dl>
+<dt><strong>&lt;button&gt;</strong></dt><dd>Creates a clickable control.<pre><code>&lt;button type=&quot;button&quot;&gt;OK&lt;/button&gt;</code></pre></dd>
+<dt><strong>&lt;datalist&gt;</strong></dt><dd>Suggests input values.<pre><code>&lt;input list=&quot;topics&quot;&gt;&lt;datalist id=&quot;topics&quot;&gt;&lt;option value=&quot;HTML&quot;&gt;&lt;/datalist&gt;</code></pre></dd>
+<dt><strong>&lt;fieldset&gt;</strong></dt><dd>Groups related form fields.<pre><code>&lt;fieldset&gt;&lt;legend&gt;Details&lt;/legend&gt;&lt;input aria-label=&quot;Name&quot;&gt;&lt;/fieldset&gt;</code></pre></dd>
+<dt><strong>&lt;form&gt;</strong></dt><dd>Groups controls for collecting data.<pre><code>&lt;form&gt;&lt;label&gt;Name &lt;input name=&quot;name&quot;&gt;&lt;/label&gt;&lt;/form&gt;</code></pre></dd>
+<dt><strong>&lt;input&gt;</strong></dt><dd>Accepts a user value.<pre><code>&lt;input type=&quot;text&quot; placeholder=&quot;Name&quot; aria-label=&quot;Name&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;label&gt;</strong></dt><dd>Names a form control.<pre><code>&lt;label&gt;Name &lt;input&gt;&lt;/label&gt;</code></pre></dd>
+<dt><strong>&lt;legend&gt;</strong></dt><dd>Names a fieldset.<pre><code>&lt;fieldset&gt;&lt;legend&gt;Details&lt;/legend&gt;&lt;/fieldset&gt;</code></pre></dd>
+<dt><strong>&lt;meter&gt;</strong></dt><dd>Shows a measurement within a range.<pre><code>&lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;8&quot;&gt;8/10&lt;/meter&gt;</code></pre></dd>
+<dt><strong>&lt;optgroup&gt;</strong></dt><dd>Groups choices in a select.<pre><code>&lt;select aria-label=&quot;Course&quot;&gt;&lt;optgroup label=&quot;Web&quot;&gt;&lt;option&gt;HTML&lt;/option&gt;&lt;/optgroup&gt;&lt;/select&gt;</code></pre></dd>
+<dt><strong>&lt;option&gt;</strong></dt><dd>Adds a selectable choice.<pre><code>&lt;select aria-label=&quot;Course&quot;&gt;&lt;option&gt;HTML&lt;/option&gt;&lt;/select&gt;</code></pre></dd>
+<dt><strong>&lt;output&gt;</strong></dt><dd>Displays a calculation result.<pre><code>&lt;output&gt;12&lt;/output&gt;</code></pre></dd>
+<dt><strong>&lt;progress&gt;</strong></dt><dd>Shows how much work is complete.<pre><code>&lt;progress value=&quot;4&quot; max=&quot;10&quot;&gt;40%&lt;/progress&gt;</code></pre></dd>
+<dt><strong>&lt;select&gt;</strong></dt><dd>Offers a choice menu.<pre><code>&lt;select aria-label=&quot;Course&quot;&gt;&lt;option&gt;HTML&lt;/option&gt;&lt;option&gt;CSS&lt;/option&gt;&lt;/select&gt;</code></pre></dd>
+<dt><strong>&lt;selectedcontent&gt;</strong></dt><dd>Mirrors the chosen option in a customizable select.<pre><code>&lt;select&gt;&lt;button&gt;&lt;selectedcontent&gt;&lt;/selectedcontent&gt;&lt;/button&gt;&lt;option&gt;HTML&lt;/option&gt;&lt;/select&gt;</code></pre></dd>
+<dt><strong>&lt;textarea&gt;</strong></dt><dd>Accepts several lines of text.<pre><code>&lt;textarea aria-label=&quot;Notes&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;</code></pre></dd>
+</dl>
+<h2>Interactive elements</h2><dl>
+<dt><strong>&lt;details&gt;</strong></dt><dd>Makes an expandable section.<pre><code>&lt;details&gt;&lt;summary&gt;More&lt;/summary&gt;Extra notes&lt;/details&gt;</code></pre></dd>
+<dt><strong>&lt;dialog&gt;</strong></dt><dd>Defines a dialog box.<pre><code>&lt;dialog open&gt;Example message&lt;/dialog&gt;</code></pre></dd>
+<dt><strong>&lt;geolocation&gt;</strong></dt><dd>Offers a location-sharing control.<pre><code>&lt;geolocation&gt;&lt;/geolocation&gt;</code></pre></dd>
+<dt><strong>&lt;summary&gt;</strong></dt><dd>Labels an expandable section.<pre><code>&lt;details&gt;&lt;summary&gt;Read more&lt;/summary&gt;Notes&lt;/details&gt;</code></pre></dd>
+</dl>
+<h2>Web Components</h2><dl>
+<dt><strong>&lt;slot&gt;</strong></dt><dd>Marks where component content goes.<pre><code>&lt;template&gt;&lt;slot name=&quot;title&quot;&gt;&lt;/slot&gt;&lt;/template&gt;</code></pre></dd>
+<dt><strong>&lt;template&gt;</strong></dt><dd>Stores markup for later use.<pre><code>&lt;template&gt;&lt;p&gt;Hidden until used&lt;/p&gt;&lt;/template&gt;</code></pre></dd>
+</dl>
+<h2>Obsolete and deprecated elements</h2><dl>
+<dt><strong>&lt;acronym&gt;</strong></dt><dd>Old abbreviation marker; use abbr.<pre><code>&lt;acronym title=&quot;World Health Organization&quot;&gt;WHO&lt;/acronym&gt;</code></pre></dd>
+<dt><strong>&lt;big&gt;</strong></dt><dd>Old larger text element; use CSS.<pre><code>&lt;big&gt;Large&lt;/big&gt;</code></pre></dd>
+<dt><strong>&lt;center&gt;</strong></dt><dd>Old centering element; use CSS.<pre><code>&lt;center&gt;Centered&lt;/center&gt;</code></pre></dd>
+<dt><strong>&lt;content&gt;</strong></dt><dd>Old shadow DOM insertion point; use slot.<pre><code>&lt;content&gt;&lt;/content&gt;</code></pre></dd>
+<dt><strong>&lt;dir&gt;</strong></dt><dd>Old directory list; use ul.<pre><code>&lt;dir&gt;&lt;li&gt;File&lt;/li&gt;&lt;/dir&gt;</code></pre></dd>
+<dt><strong>&lt;font&gt;</strong></dt><dd>Old font formatting; use CSS.<pre><code>&lt;font color=&quot;blue&quot;&gt;Blue&lt;/font&gt;</code></pre></dd>
+<dt><strong>&lt;frame&gt;</strong></dt><dd>Old embedded frame.<pre><code>&lt;frame src=&quot;page.html&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;frameset&gt;</strong></dt><dd>Old layout of frames.<pre><code>&lt;frameset cols=&quot;50%,50%&quot;&gt;&lt;frame src=&quot;a.html&quot;&gt;&lt;frame src=&quot;b.html&quot;&gt;&lt;/frameset&gt;</code></pre></dd>
+<dt><strong>&lt;image&gt;</strong></dt><dd>Old image element; use img.<pre><code>&lt;image src=&quot;photo.png&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;marquee&gt;</strong></dt><dd>Old moving text effect.<pre><code>&lt;marquee&gt;News&lt;/marquee&gt;</code></pre></dd>
+<dt><strong>&lt;menuitem&gt;</strong></dt><dd>Old popup menu command.<pre><code>&lt;menuitem label=&quot;Save&quot;&gt;</code></pre></dd>
+<dt><strong>&lt;nobr&gt;</strong></dt><dd>Old way to prevent line wrapping.<pre><code>&lt;nobr&gt;Keep together&lt;/nobr&gt;</code></pre></dd>
+<dt><strong>&lt;noembed&gt;</strong></dt><dd>Old fallback for embedded content.<pre><code>&lt;noembed&gt;Unavailable&lt;/noembed&gt;</code></pre></dd>
+<dt><strong>&lt;noframes&gt;</strong></dt><dd>Old fallback for frames.<pre><code>&lt;noframes&gt;Frames unavailable&lt;/noframes&gt;</code></pre></dd>
+<dt><strong>&lt;param&gt;</strong></dt><dd>Old object configuration element.<pre><code>&lt;object&gt;&lt;param name=&quot;mode&quot; value=&quot;demo&quot;&gt;&lt;/object&gt;</code></pre></dd>
+<dt><strong>&lt;plaintext&gt;</strong></dt><dd>Old raw-text mode until document end.<pre><code>&lt;plaintext&gt;Raw text</code></pre></dd>
+<dt><strong>&lt;rb&gt;</strong></dt><dd>Old ruby base marker.<pre><code>&lt;ruby&gt;&lt;rb&gt;字&lt;/rb&gt;&lt;rt&gt;ji&lt;/rt&gt;&lt;/ruby&gt;</code></pre></dd>
+<dt><strong>&lt;rtc&gt;</strong></dt><dd>Old grouping for ruby annotations.<pre><code>&lt;ruby&gt;&lt;rb&gt;字&lt;/rb&gt;&lt;rtc&gt;&lt;rt&gt;ji&lt;/rt&gt;&lt;/rtc&gt;&lt;/ruby&gt;</code></pre></dd>
+<dt><strong>&lt;shadow&gt;</strong></dt><dd>Old shadow DOM insertion element.<pre><code>&lt;shadow&gt;&lt;/shadow&gt;</code></pre></dd>
+<dt><strong>&lt;strike&gt;</strong></dt><dd>Old crossed-out text; use s or del.<pre><code>&lt;strike&gt;Old&lt;/strike&gt;</code></pre></dd>
+<dt><strong>&lt;tt&gt;</strong></dt><dd>Old fixed-width text; use CSS or code.<pre><code>&lt;tt&gt;Text&lt;/tt&gt;</code></pre></dd>
+<dt><strong>&lt;xmp&gt;</strong></dt><dd>Old raw markup display; use pre and code.<pre><code>&lt;xmp&gt;&lt;p&gt;Example&lt;/p&gt;&lt;/xmp&gt;</code></pre></dd>
+</dl>
+</body></html>
