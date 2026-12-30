@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Library | Web Technologies</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="topbar"><a href="../../index.html">← Portfolio</a><span>ISMA / Web Technologies</span></div>
+    <div class="hero">
+      <div><p class="eyebrow">Personal collection</p><h1>My Library</h1><p>Keep track of the books you want to read and those you have finished.</p></div>
+      <button id="new-book" type="button" class="primary">+ New book</button>
+    </div>
+  </header>
+  <main>
+    <section class="summary" aria-label="Library statistics">
+      <div><span>Total books</span><strong id="total">0</strong></div>
+      <div><span>Finished</span><strong id="finished">0</strong></div>
+      <div><span>To read</span><strong id="unread">0</strong></div>
+    </section>
+    <section class="collection" aria-labelledby="collection-title">
+      <div class="section-head"><h2 id="collection-title">Your collection</h2><p id="count"></p></div>
+      <div id="books" class="book-grid"></div>
+      <p id="empty" hidden>No books yet. Add one to start your collection.</p>
+    </section>
+    <p id="feedback" role="status" class="feedback"></p>
+  </main>
+  <dialog id="book-dialog">
+    <form id="book-form">
+      <div class="dialog-head"><h2>Add a book</h2><button id="close" type="button" class="secondary" aria-label="Close form">×</button></div>
+      <label for="title">Title</label><input id="title" name="title" required maxlength="100">
+      <label for="author">Author</label><input id="author" name="author" required maxlength="100">
+      <label for="pages">Pages</label><input id="pages" name="pages" type="number" min="1" max="100000" required>
+      <label class="check" for="read"><input id="read" name="read" type="checkbox"> I have finished reading this book</label>
+      <div class="actions"><button id="cancel" class="secondary" type="button">Cancel</button><button class="primary" type="submit">Add book</button></div>
+    </form>
+  </dialog>
+  <footer>Sandors Preinesbergers · Task 21.10.2026 · Books reset on page reload.</footer>
+</body>
+</html>

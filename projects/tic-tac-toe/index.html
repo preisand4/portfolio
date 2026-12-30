@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe | Web Technologies</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><div class="topbar"><a href="../../index.html">← Portfolio</a><span>ISMA / Web Technologies</span></div></header>
+  <main>
+    <div class="heading"><p>Two-player local game</p><h1>Tic-Tac-Toe</h1><p>Take turns placing your marks. Three in a row wins.</p></div>
+    <div class="game-layout">
+      <section class="settings" aria-labelledby="players-title">
+        <h2 id="players-title">Players</h2>
+        <form id="players">
+          <label for="player-x"><span class="mark x">X</span> Player 1</label>
+          <input id="player-x" maxlength="24" value="Player 1">
+          <label for="player-o"><span class="mark o">O</span> Player 2</label>
+          <input id="player-o" maxlength="24" value="Player 2">
+          <button type="submit" class="primary">Start / Restart</button>
+        </form>
+        <p class="rules">Play on the same device. Select any empty square. X always starts a new round.</p>
+      </section>
+      <section class="play" aria-labelledby="round-title">
+        <h2 id="round-title">Game board</h2>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="board" class="board" aria-label="Tic-tac-toe board"></div>
+        <button id="reset" type="button" class="secondary">Reset round</button>
+      </section>
+    </div>
+  </main>
+  <footer>Sandors Preinesbergers · Task 21.10.2026 · JavaScript factory functions and modules</footer>
+</body>
+</html>
