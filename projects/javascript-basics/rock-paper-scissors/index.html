@@ -13,6 +13,7 @@
 <main>
   <div class="heading"><p>Foundations · JavaScript Basics</p><h1>Rock Paper Scissors</h1><p>Choose a move. The first player to reach five points wins.</p></div>
   <section class="panel game">
+  <p style="margin-top:0" class="muted"><strong>How the computer plays:</strong> The computer uses <code>Math.random()</code> to choose rock, paper or scissors. Each choice has a 1 in 3 chance (about 33.3%). Every round is independent of the previous rounds.</p>
   <div class="scores"><div><p>You</p><strong id="human-score">0</strong></div><div><p>Computer</p><strong id="computer-score">0</strong></div></div>
   <div class="choices" aria-label="Choose a move">
     <button data-choice="rock"><span class="symbol" aria-hidden="true">✊</span>Rock</button>
