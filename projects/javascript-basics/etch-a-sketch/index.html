@@ -5,23 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Etch-a-Sketch | Task 06</title>
   <link rel="stylesheet" href="../style.css">
-  <style>.tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:22px}.tools label{font-weight:600}.tools select{padding:9px;border:1px solid #aebcc7;border-radius:6px;background:white;color:var(--ink)}#dimensions{margin-left:auto}.board{--size:16;display:flex;flex-direction:column;width:min(100%,560px);aspect-ratio:1;margin:auto;outline:1px solid #92a4b1;background:white;touch-action:none;user-select:none;overflow:hidden}.board-row{display:flex;flex:1 1 0;min-height:0}.cell{flex:1 1 0;min-width:0;background:#fff;box-shadow:inset 0 0 0 .4px #dce5eb}.note{text-align:center;margin:15px 0 0}</style>
+  <style>
+    .tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+    .tools label{font-weight:600}
+    .tools select{padding:9px;border:1px solid #aebcc7;border-radius:6px;background:white;color:var(--ink)}
+    .field{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    #color{width:44px;height:40px;padding:3px;border:1px solid #aebcc7;border-radius:6px;background:white;cursor:pointer}
+    #dimensions{margin-left:auto}
+    #drawing-status{font-size:.9rem}
+    .board{--size:16;display:flex;flex-direction:column;width:min(100%,560px);aspect-ratio:1;margin:auto;outline:1px solid #92a4b1;background:white;touch-action:none;user-select:none;overflow:hidden;cursor:crosshair}
+    .board[data-drawing="paused"]{cursor:default}
+    .board-row{display:flex;flex:1 1 0;min-height:0}
+    .cell{flex:1 1 0;min-width:0;background:#fff;box-shadow:inset 0 0 0 .4px #dce5eb}
+    .note{text-align:center;margin:15px 0 0}
+    @media(max-width:500px){#dimensions{margin-left:0}}
+  </style>
   <script defer src="script.js"></script>
 </head>
 <body>
 <header><nav class="topbar"><a href="../../../index.html">← Portfolio</a><a href="../index.html">JavaScript Basics</a><span>ISMA · Web Technologies</span></nav></header>
 <main>
-  <div class="heading"><p>Foundations · JavaScript Basics</p><h1>Etch-a-Sketch</h1><p>Move the pointer over the cells to draw. On a touch screen, drag across the board.</p></div>
+  <div class="heading"><p>Foundations · JavaScript Basics</p><h1>Etch-a-Sketch</h1><p>Draw by moving your mouse over the grid, or choose Click and drag for more control. On a touch screen, drag across the board.</p></div>
   <section class="panel">
   <div class="tools">
-    <button class="primary" id="resize">New grid</button>
+    <button class="primary" id="toggle-drawing">Pause drawing</button>
+    <button id="resize">New grid</button>
     <button id="clear">Clear drawing</button>
-    <label for="mode">Mode</label>
-    <select id="mode"><option value="black">Black</option><option value="rainbow">Rainbow</option><option value="shade">Darken</option><option value="eraser">Eraser</option></select>
     <span id="dimensions" class="muted" role="status">16 × 16</span>
   </div>
+  <div class="tools">
+    <div class="field"><label for="method">Drawing</label>
+      <select id="method"><option value="hover">Hover</option><option value="press">Click and drag</option></select>
+    </div>
+    <div class="field"><label for="mode">Mode</label>
+      <select id="mode"><option value="black">Black</option><option value="custom">Custom color</option><option value="rainbow">Rainbow</option><option value="shade">Darken</option><option value="eraser">Eraser</option></select>
+    </div>
+    <div class="field"><label for="color">Color</label><input id="color" type="color" value="#16776f"></div>
+    <span id="drawing-status" class="muted" role="status">Drawing enabled.</span>
+  </div>
   <div id="board" class="board" aria-label="Drawing area"></div>
-  <p class="muted note">Choose a grid from 1 to 100 squares per side. The total board size stays the same.</p>
+  <p class="muted note">Choose a grid from 1 to 100 squares per side. Pause, change the color, then resume without losing your drawing.</p>
 </section>
 </main>
 <footer>Sandors Preinesbergers · Information Systems · Assignment 28.10.2026</footer>
