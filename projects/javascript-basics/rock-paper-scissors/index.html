@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rock Paper Scissors | Task 06</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>.game{max-width:760px;margin:auto}.scores,.last{display:grid;grid-template-columns:1fr 1fr;gap:14px;text-align:center}.scores>div,.last>div{background:#edf3f5;border:1px solid var(--line);padding:16px;border-radius:8px}.scores p{margin:0;color:var(--muted)}.scores strong{display:block;font-size:3rem;color:var(--navy)}.choices{display:flex;gap:12px;margin:22px 0}.choices button{flex:1;min-width:0;background:#fff}.symbol{display:block;font-size:2rem;margin-bottom:4px}.last strong{display:block;margin-top:3px;text-transform:capitalize}.bottom{display:flex;flex-wrap:wrap;gap:15px;align-items:center}.bottom span{margin-left:auto}@media(max-width:430px){.choices{gap:6px}.choices button{padding:10px 4px}}</style>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><nav class="topbar"><a href="../../../index.html">← Portfolio</a><a href="../index.html">JavaScript Basics</a><span>ISMA · Web Technologies</span></nav></header>
+<main>
+  <div class="heading"><p>Foundations · JavaScript Basics</p><h1>Rock Paper Scissors</h1><p>Choose a move. The first player to reach five points wins.</p></div>
+  <section class="panel game">
+  <div class="scores"><div><p>You</p><strong id="human-score">0</strong></div><div><p>Computer</p><strong id="computer-score">0</strong></div></div>
+  <div class="choices" aria-label="Choose a move">
+    <button data-choice="rock"><span class="symbol" aria-hidden="true">✊</span>Rock</button>
+    <button data-choice="paper"><span class="symbol" aria-hidden="true">✋</span>Paper</button>
+    <button data-choice="scissors"><span class="symbol" aria-hidden="true">✌</span>Scissors</button>
+  </div>
+  <div class="last"><div><span class="muted">Your choice</span><strong id="human-choice">—</strong></div><div><span class="muted">Computer choice</span><strong id="computer-choice">—</strong></div></div>
+  <p id="result" class="status" role="status">Choose rock, paper or scissors to begin.</p>
+  <div class="bottom"><button class="primary" id="reset">Reset game</button><a href="console.html">Console version</a><span id="rounds" class="muted">0 rounds</span></div>
+</section>
+<p class="muted">Rock beats scissors, paper beats rock, scissors beats paper. A draw does not change either score.</p>
+</main>
+<footer>Sandors Preinesbergers · Information Systems · Assignment 28.10.2026</footer>
+</body>
+</html>

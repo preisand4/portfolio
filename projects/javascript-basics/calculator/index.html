@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator | Task 06</title>
+  <link rel="stylesheet" href="../style.css">
+  <style>.calculator{max-width:430px;margin:auto}.display{background:var(--navy);color:white;text-align:right;padding:18px;border-radius:9px;margin-bottom:15px;overflow:hidden}.expression{min-height:24px;color:#c5dbe2;font-size:.88rem}#display{display:block;min-height:54px;font-size:clamp(1.7rem,5vw,2.4rem);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.keys button{min-height:56px;font-size:1.25rem}.keys .operator{background:#d7ece9;border-color:#b4d7d1}.keys .utility{background:#e2e8ee}.keys .equal{grid-row:span 2}.keys .zero{grid-column:span 2}.calculator p{margin-bottom:0;font-size:.9rem}</style>
+  <script defer src="script.js"></script>
+</head>
+<body>
+<header><nav class="topbar"><a href="../../../index.html">← Portfolio</a><a href="../index.html">JavaScript Basics</a><span>ISMA · Web Technologies</span></nav></header>
+<main>
+  <div class="heading"><p>Foundations · JavaScript Basics</p><h1>Calculator</h1><p>Use the buttons or your keyboard to perform basic arithmetic.</p></div>
+  <section class="panel calculator" aria-label="Calculator">
+  <div class="display"><div id="expression" class="expression">Ready</div><output id="display" aria-live="polite">0</output></div>
+  <div id="keys" class="keys">
+    <button class="utility" data-key="clear">AC</button><button class="utility" data-key="backspace" aria-label="Backspace">⌫</button><button class="operator" data-key="/" aria-label="Divide">÷</button><button class="operator" data-key="*" aria-label="Multiply">×</button>
+    <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button><button class="operator" data-key="-">−</button>
+    <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button><button class="operator" data-key="+">+</button>
+    <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button><button class="primary equal" data-key="=">=</button>
+    <button class="zero" data-key="0">0</button><button data-key=".">.</button>
+  </div>
+  <p class="muted">Operations are evaluated one pair at a time. AC clears the calculator.</p>
+</section>
+</main>
+<footer>Sandors Preinesbergers · Information Systems · Assignment 28.10.2026</footer>
+</body>
+</html>
